@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Swiss Taekwondo Refugee Team - United High Performance Team</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
@@ -14,27 +14,31 @@
             <img src="logo.png" alt="Swiss UHP Team Logo - Taekwondo For All">
         </div>
 
-        <nav aria-label="Hauptnavigation">
-            <ul>
-                <li><a href="#ausgangslage">Ausgangslage</a></li>
-                <li><a href="#ziel">Ziel</a></li>
-                <li><a href="#ethik">Ethik</a></li>
-                <li><a href="#benefits">Benefits</a></li>
-                <li><a href="#engagement">Engagement</a></li>
-            </ul>
-        </nav>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle-cb">
+        <label for="menu-toggle" class="menu-toggle-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
 
-        <nav aria-label="Externe Links und Sprache">
-            <ul>
-                <li><a href="https://www.swisstaekwondo.ch" target="_blank" rel="noopener">Swiss Taekwondo</a></li>
-                <li><a href="https://www.taekwondobern.ch" target="_blank" rel="noopener">Taekwondo Bern</a></li>
-                <li>
-                    <select aria-label="Sprachauswahl">
-                        <option value="de" selected>Deutsch</option>
-                    </select>
-                </li>
-            </ul>
-        </nav>
+        <div class="nav-wrapper">
+            <nav aria-label="Hauptnavigation">
+                <ul>
+                    <li><a href="#ausgangslage">Ausgangslage</a></li>
+                    <li><a href="#ziel">Ziel</a></li>
+                    <li><a href="#ethik">Ethik</a></li>
+                    <li><a href="#benefits-athleten">Benefits</a></li>
+                    <li><a href="#engagement">Engagement</a></li>
+                </ul>
+            </nav>
+
+            <nav aria-label="Externe Links">
+                <ul>
+                    <li><a href="https://www.swisstaekwondo.ch" target="_blank" rel="noopener">Swiss Taekwondo</a></li>
+                    <li><a href="https://www.taekwondobern.ch" target="_blank" rel="noopener">Taekwondo Bern</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <main>
@@ -55,6 +59,74 @@
                 <a href="#engagement" class="button-overlay">Team unterstützen</a>
             </div>
         </section>
+
+        <section id="ausgangslage" class="split-section">
+            <div class="split-left">
+                <p class="section-label">AUSGANGSLAGE</p>
+                <h2>Starke Athleten. Schwache Strukturen.</h2>
+            </div>
+            <div class="split-right">
+                <p class="highlight-text">
+                    Schweizer Sportverbände stossen an administrative Grenzen, wenn es um die Integration von geflüchteten Athlet:innen geht.
+                </p>
+                <p>
+                    Es fehlt an klaren Strukturen, die über Einzelfallentscheidungen hinausgehen. Das Swiss Taekwondo UHP Team schafft hier Abhilfe: Es bildet eine verlässliche Schnittstelle zwischen Sportverbänden, Behörden und Trainingspartnern, um eine nachhaltige sportliche und gesellschaftliche Integration zu sichern.
+                </p>
+            </div>
+        </section>
+
+        <section id="ziel" class="split-section light-section">
+            <div class="split-left">
+                <p class="section-label">ZUSTÄNDIGKEIT & ZIEL</p>
+                <p class="highlight-text">
+                    Das UHP Team will geflüchteten Athlet:innen eine echte sportliche Perspektive geben – im Einklang mit den Werten des olympischen Sports und der humanitären Tradition der Schweiz.
+                </p>
+                <div class="info-box">
+                    <h3>Benefits im Fokus</h3>
+                    <ul>
+                        <li>Integration durch Leistungssport fördern.</li>
+                        <li>Zugang zu Meisterschaften und Kadertrainings sichern.</li>
+                        <li>Strukturen schaffen, die für alle Beteiligten verlässlich sind.</li>
+                        <li>Werte des Taekwondo (Respekt, Disziplin, Fairness) leben.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="split-right centered-flex">
+                <h2>Ein Team. Ohne Wenn und Aber.</h2>
+                <div class="one-team-logo">
+                    <svg viewBox="0 0 160 160" width="160" height="160">
+                        <circle cx="80" cy="80" r="75" fill="none" stroke="#5B74A2" stroke-width="2" stroke-dasharray="6 6"/>
+                        <circle cx="80" cy="80" r="65" fill="none" stroke="#C1002A" stroke-width="4"/>
+                        <text x="80" y="75" font-family="'Inter', sans-serif" font-weight="900" font-size="16" fill="#C1002A" text-anchor="middle">ONE</text>
+                        <text x="80" y="98" font-family="'Inter', sans-serif" font-weight="900" font-size="16" fill="#C1002A" text-anchor="middle">TEAM</text>
+                        <path d="M 50 115 Q 80 135 110 115" stroke="#5B74A2" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <section id="ethik" class="split-section">
+            <div class="split-left">
+                <p class="section-label">ETHIK & INTEGRITÄT</p>
+                <h2>Leistung und Verantwortung. Kein Widerspruch.</h2>
+                <p class="highlight-text">
+                    Sportlicher Erfolg darf nie auf Kosten der Menschenwürde gehen. Das UHP Team bekennt sich klar zu den Richtlinien von Swiss Sport Integrity.
+                </p>
+                <p>
+                    Wir stehen für einen sauberen, fairen und respektvollen Leistungssport. Durch klare Verhaltensregeln und offene Ansprechpartner schützen wir unsere Athlet:innen und fördern sie in ihrer persönlichen Entwicklung.
+                </p>
+            </div>
+            <div class="split-right">
+                <div class="info-box border-accent">
+                    <h3>Ethik-Kodex</h3>
+                    <ul>
+                        <li>Respektvoller Umgang auf und neben der Matte.</li>
+                        <li>Nulltoleranz bei Doping und jeglicher Diskriminierung.</li>
+                        <li>Transparente Prozesse und Kommunikation.</li>
+                        <li>Förderung der Athleten als Persönlichkeiten.</li>
+                    </ul>
+                </div>
+            </div>
         </section>
 
         <section id="benefits-athleten">
@@ -72,27 +144,6 @@
                 ihnen ermöglicht, ihr volles Potenzial zu entfalten.
             </p>
 
-            <div class="athletes-grid">
-                <article class="card">
-                    <div class="image-placeholder">[Bild Platzhalter]</div>
-                    <p class="card-category">Team</p>
-                    <p class="card-meta">bis 58 kg · 2005 | Afghanistan</p>
-                    <blockquote>«Auf der Matte zählt nur, wer du bist – nicht, woher du kommst.»</blockquote>
-                </article>
-
-                <article class="card">
-                    <div class="image-placeholder">[Bild Platzhalter]</div>
-                    <p class="card-category">Team</p>
-                    <p class="card-meta">bis 58 kg · 2005 | Afghanistan</p>
-                    <blockquote>«Auf der Matte zählt nur, wer du bist – nicht, woher du kommst.»</blockquote>
-                </article>
-
-                <article class="card">
-                    <div class="image-placeholder">[Bild Platzhalter]</div>
-                    <p class="card-category">Team</p>
-                    <p class="card-meta">bis 58 kg · 2005 | Afghanistan</p>
-                    <blockquote>«Auf der Matte zählt nur, wer du bist – nicht, woher du kommst.»</blockquote>
-                </article>
             </div>
 
             <div class="info-note">
@@ -189,53 +240,58 @@
                     </form>
                 </div>
             </div>
-
-            <div class="detailed-contact-form">
-                <h3>Kontakt & Anmeldung (Footer Form)</h3>
-                <form action="#" method="POST">
-                    <div>
-                        <label for="vorname">Vorname</label>
-                        <input type="text" id="vorname" name="vorname" placeholder="Max">
-                    </div>
-                    <div>
-                        <label for="nachname">Nachname</label>
-                        <input type="text" id="nachname" name="nachname" placeholder="Muster">
-                    </div>
-                    <div>
-                        <label for="organisation">Organisation (optional)</label>
-                        <input type="text" id="organisation" name="organisation" placeholder="z.B. Swiss Taekwondo">
-                    </div>
-                    <div>
-                        <label for="email-main">E-Mail-Adresse</label>
-                        <input type="email" id="email-main" name="email" required placeholder="max.muster@mail.ch">
-                    </div>
-                    <div>
-                        <label for="nachricht">Ihre Nachricht</label>
-                        <textarea id="nachricht" name="nachricht"
-                            placeholder="Ich interessiere mich für das UHP Team und möchte..."></textarea>
-                    </div>
-
-                    <div>
-                        <input type="checkbox" id="privacy-main" name="privacy_main" required>
-                        <label for="privacy-main">Ich stimme der Datenschutzrichtlinie zu (kein Spam).</label>
-                    </div>
-                    <div>
-                        <input type="checkbox" id="newsletter-main" name="newsletter_main">
-                        <label for="newsletter-main">Ich möchte den Newsletter abonnieren.</label>
-                    </div>
-
-                    <button type="submit">Nachricht senden</button>
-                </form>
-            </div>
         </section>
     </main>
 
-    <footer>
+<footer>
+    <div class="footer-top">
         <div class="footer-logo">
-            <img src="logo.png" alt="Swiss UHP Team - Eine Initiative des Taekwondo Bern">
+            <div class="logo-box">
+                <img src="logo.png" alt="Swiss UHP Team - Eine Initiative des Taekwondo Bern">
+            </div>
             <p>Eine Initiative des Taekwondo Bern</p>
         </div>
 
+        <div class="detailed-contact-form">
+            <h3>Kontakt & Anmeldung (Footer Form)</h3>
+            <form action="#" method="POST">
+                <div>
+                    <label for="vorname">Vorname</label>
+                    <input type="text" id="vorname" name="vorname" placeholder="Max">
+                </div>
+                <div>
+                    <label for="nachname">Nachname</label>
+                    <input type="text" id="nachname" name="nachname" placeholder="Muster">
+                </div>
+                <div>
+                    <label for="organisation">Organisation (optional)</label>
+                    <input type="text" id="organisation" name="organisation" placeholder="z.B. Swiss Taekwondo">
+                </div>
+                <div>
+                    <label for="email-main">E-Mail-Adresse</label>
+                    <input type="email" id="email-main" name="email" required placeholder="max.muster@mail.ch">
+                </div>
+                <div>
+                    <label for="nachricht">Ihre Nachricht</label>
+                    <textarea id="nachricht" name="nachricht"
+                        placeholder="Ich interessiere mich für das UHP Team und möchte..."></textarea>
+                </div>
+
+                <div>
+                    <input type="checkbox" id="privacy-main" name="privacy_main" required>
+                    <label for="privacy-main">Ich stimme der Datenschutzrichtlinie zu (kein Spam).</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="newsletter-main" name="newsletter_main">
+                    <label for="newsletter-main">Ich möchte den Newsletter abonnieren.</label>
+                </div>
+
+                <button type="submit">Nachricht senden</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
         <nav aria-label="Rechtliche Links">
             <ul>
                 <li><a href="#datenschutz">Datenschutz</a></li>
@@ -248,9 +304,10 @@
             <p>Umgesetzt mit Sportgeist & Leidenschaft durch die SBW Mediamatik Sport, St. Gallen</p>
             <p>&copy; 2026 Swiss Taekwondo Refugee Team</p>
         </div>
+    </div>
 
-        <a href="#hero" aria-label="Nach oben scrollen">↑</a>
-    </footer>
+    <a href="#hero" aria-label="Nach oben scrollen">↑</a>
+</footer>
 
 </body>
 
